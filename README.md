@@ -14,13 +14,15 @@ This repository contains the static dashboard UI for Mayuu's Neon Control Centre
 
 In Vercel, open the [Mayuu Control API environment settings](https://vercel.com/mayurpisal627-devs-projects/mayuu-control-neon-api/settings/environment-variables) and add:
 
-- `NEON_API_KEY` — encrypted Neon API key. Never paste it into GitHub, this HTML page, or browser storage.
+- Preferred: `NEON_API_KEY_PHANTOM`, `NEON_API_KEY_QR`, `NEON_API_KEY_MAYUR` — three encrypted project-scoped Neon API keys, one per project.
+- Simpler alternative: `NEON_API_KEY` — one personal API key with access to all projects your account can reach. This is broader access; use only if you accept that scope.
+- Never paste any key into GitHub, this HTML page, chat, or browser storage.
 - `NEON_ORG_ID` — already configured as `org-rough-rain-01039784`.
 - `CONTROLLED_PROJECT_IDS` — already configured to allow only the QR System, PHANTOM Control Centre and the unused Mayur project.
 - `NEON_AUTH_JWKS_URL` — already configured.
 - `DATABASE_URL` — already configured for the server-side owner identity lookup.
 
-Use a project-scoped Neon API key where possible. The backend still enforces an explicit project allowlist and owner email allowlist.
+Project-scoped keys are preferred because each key is limited to one project. The backend still enforces an explicit project allowlist and owner email allowlist.
 
 ## Deploy
 
